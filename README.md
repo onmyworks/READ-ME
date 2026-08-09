@@ -1,1 +1,1 @@
-# READ-ME
+# READ-ME The timestamp for each is given in each repository. The timestamps are origin stump OTS files and Origin stamp certificates and 01361 timestamp server- So each document is time stamped with three 3 independent methods.
