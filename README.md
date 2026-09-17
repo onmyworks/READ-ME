@@ -1,1 +1,2 @@
 # READ-ME The timestamp for each is given in each repository. The timestamps are origin stamp OTS files and Origin-stamp certificates and 1361 timestamp server- So each document is time stamped with three 3 independent methods.
+All these papers, their concepts formed from the start  with pen only paper, without using a computer,  then they were typed from hand written into the earliest .Tex file drafts and the earliest drafts of the papers are from 2023(as the timestamps provably show).
